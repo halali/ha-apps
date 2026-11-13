@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.5.2
+
+- Bumped upstream `seerr-team/seerr` to `v3.5.2` (auto-update).
+
 ## 3.5.1
 
 - Bumped upstream `seerr-team/seerr` to `v3.5.1` (auto-update).
