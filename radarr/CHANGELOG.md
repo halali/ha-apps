@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.0.3.10918
+
+- Bumped LinuxServer.io `radarr` to `7.0.3.10918` (auto-update).
+
 ## 6.4.4.10685.2
 
 - Tell Radarr the protocol the browser actually used. nginx was setting
