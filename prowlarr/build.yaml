@@ -1,6 +1,6 @@
 ---
 build_from:
-  amd64: lscr.io/linuxserver/prowlarr:2.7.0.5723-ls166
+  amd64: lscr.io/linuxserver/prowlarr:3.0.2.5780-ls169
 labels:
   org.opencontainers.image.title: "Prowlarr"
   org.opencontainers.image.description: "Prowlarr add-on for Home Assistant"

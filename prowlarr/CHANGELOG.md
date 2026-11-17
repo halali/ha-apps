@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.2.5780
+
+- Bumped LinuxServer.io `prowlarr` to `3.0.2.5780` (auto-update).
+
 ## 2.7.0.5723.2
 
 - Tell Prowlarr the protocol the browser actually used. nginx was setting
