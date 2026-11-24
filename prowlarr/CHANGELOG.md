@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.1.0.5799
+
+- Bumped LinuxServer.io `prowlarr` to `3.1.0.5799` (auto-update).
+
 ## 3.0.2.5780
 
 - Bumped LinuxServer.io `prowlarr` to `3.0.2.5780` (auto-update).

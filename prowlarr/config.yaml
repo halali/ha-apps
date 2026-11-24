@@ -1,6 +1,6 @@
 ---
 name: Prowlarr
-version: "3.0.2.5780"
+version: "3.1.0.5799"
 slug: prowlarr
 description: >-
   Indexer manager and proxy for Sonarr, Radarr, and other *arr apps.
