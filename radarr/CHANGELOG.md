@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.1.2.11103
+
+- Bumped LinuxServer.io `radarr` to `7.1.2.11103` (auto-update).
+
 ## 7.0.3.10918
 
 - Bumped LinuxServer.io `radarr` to `7.0.3.10918` (auto-update).
