@@ -1,9 +1,9 @@
 ---
 build_from:
-  amd64: lscr.io/linuxserver/radarr:7.1.2.11103-ls332
-  aarch64: lscr.io/linuxserver/radarr:7.1.2.11103-ls332
-  armv7: lscr.io/linuxserver/radarr:7.1.2.11103-ls332
-  armhf: lscr.io/linuxserver/radarr:7.1.2.11103-ls332
+  amd64: lscr.io/linuxserver/radarr:7.1.2.11103-ls333
+  aarch64: lscr.io/linuxserver/radarr:7.1.2.11103-ls333
+  armv7: lscr.io/linuxserver/radarr:7.1.2.11103-ls333
+  armhf: lscr.io/linuxserver/radarr:7.1.2.11103-ls333
 labels:
   org.opencontainers.image.title: "Radarr"
   org.opencontainers.image.description: "Radarr add-on for Home Assistant"
